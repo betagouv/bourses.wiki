@@ -1,6 +1,9 @@
 **Comment sont pris en compte les changements de situation pour lesquels la famille peut fournir un avis d'imposition N-1 ?**
 La seule solution que nous ayons trouvé pour l'instant, c'est qu'en cas de baisse de revenus considérable entre N-2 et N-1, seuls les gestionnaires peuvent modifier les informations fiscales dans le back-office, quand la famille fournit un justificatif de changement de situation (décès, séparation...).   
 
+**Comment savoir si les données complétées par la famille correspondent à l'année d'imposition demandée ?**
+Les parents ne peuvent saisir que les renseignements de leur avis d'imposition N-1 sur les revenus N-2. 
+
 **Le téléservice délivre t-il un accusé réception ?** 
 La famille reçoit un accusé de réception quand la demande a été adressée au collège. Elle est également notifiée par mail, une fois la demande instruite. 
 
