@@ -1,7 +1,7 @@
 **Comment sont pris en compte les changements de situation qui justifient que la famille fournisse un avis d'imposition N-1 ?**
 La seule solution que nous ayons trouvé pour l'instant, c'est qu'en cas de baisse de revenus considérable entre N-2 et N-1, seuls les gestionnaires peuvent modifier les informations fiscales dans le back-office, quand la famille fournit un justificatif de changement de situation (décès, séparation...).   
 
-**Quels documents puis-je fournir à mon agent comptable ? **
+**Quels documents puis-je fournir à mon agent comptable ?**
 Vous pouvez télécharger toutes les demandes reçues (que vous pouvez commentées en cas de besoin), toutes les notifications envoyées ainsi que la liste des RIB renseignés.
 Pour les RIB, les parents indiquent leur BIC et leur IBAN par "écrit", sans justificatifs papier. Sur la campagne de 2015/2016, nous n'avons reçu aucun versement refusé. Le principe de confiance a fonctionné :) 
 
