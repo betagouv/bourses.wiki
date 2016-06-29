@@ -1,1 +1,3 @@
-Welcome to the bourses wiki!
+Bienvenue !
+
+Vous cherchez probablement la [FAQ](https://github.com/sgmap/bourses/wiki/FAQ)
