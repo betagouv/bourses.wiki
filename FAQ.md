@@ -14,9 +14,9 @@ Pour les RIB, les parents indiquent leur BIC et leur IBAN par "écrit", sans jus
 **Que faire s’il existe des différences entre le responsable financier enregistré sur Siècle et l’attributaire de la bourse ?**
 Dans ce cas la meilleure chose à faire est de contacter la famille pour comprendre le changement de responsable financier.  
 
-**Comment traitez-vous le cas des concubinage ?**
+**Comment traitez-vous le cas des concubinages ?**
 Quand le foyer fiscal indique "célibataire", on demande automatiquement au demandeur de préciser s'il vit avec le second parent. En cas de concubinage on demande donc les informations fiscales du deuxième parent. 
-Cela reste du déclaratif, on ne pas savoir si les parents vivent réellement ensemble où pas... comme c'est le cas aujourd'hui avec les formulaires papiers! 
+Cela reste du déclaratif, on ne peut pas savoir si les parents vivent réellement ensemble où pas... comme c'est le cas aujourd'hui avec les formulaires papiers! 
 
 **Comment accompagner les familles qui ne sont pas équipées ou qui ont des difficultés d'usage d'Internet ?**
 Pour les familles qui n'ont pas internet, certains établissements pilotes organisent des permanences à l'intendance durant lesquelles les familles pouvaient venir faire leur demande en ligne. 
