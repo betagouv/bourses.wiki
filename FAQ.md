@@ -4,6 +4,9 @@ La seule solution que nous ayons trouvé pour l'instant, c'est qu'en cas de bais
 ## Comment savoir si les données complétées par la famille correspondent à l'année d'imposition demandée ?
 Les parents ne peuvent saisir que les renseignements de leur avis d'imposition N-1 sur les revenus N-2. 
 
+## Pourquoi ne pas récupérer le nombre d'enfants directement depuis le service des impôts ?
+Le service des impôts nous permet de récupérer le nombre de "Personnes à charge", dont [la définition est différente](http://www.impots.gouv.fr/portal/dgi/public/popup?espId=1&typePage=cpr02&docOid=documentstandard_1537&temNvlPopUp=true) du nombre d'enfants. Nous sommes donc obligés de demander une saisie manuelle de la part des demandeurs.
+
 ## Le téléservice délivre t-il un accusé réception ? 
 La famille reçoit un accusé de réception quand la demande a été adressée au collège. Elle est également notifiée par mail, une fois la demande instruite. 
 
