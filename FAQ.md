@@ -15,14 +15,14 @@ La famille reçoit un accusé de réception quand la demande a été adressée a
 
 ## Quels documents puis-je fournir à mon agent comptable ?
 Nous préparons un protocole à discuter et adapter avec votre agent comptable pour se mettre d'accord sur l'organisation de la campagne. 
-Vous pouvez télécharger toutes les demandes reçues (que vous pouvez commentées en cas de besoin), toutes les notifications envoyées ainsi que la liste des RIB renseignés. Pour les RIB, les parents indiquent leur BIC et leur IBAN par "écrit", sans justificatifs papier. Sur la campagne de 2015/2016, nous n'avons reçu aucun versement refusé. Le principe de confiance a fonctionné :) 
+Vous pouvez télécharger toutes les demandes reçues (que vous pouvez commenter en cas de besoin), toutes les notifications envoyées ainsi que la liste des RIB renseignés. Pour les RIB, les parents indiquent leur BIC et leur IBAN par "écrit", sans justificatifs papier. Sur la campagne de 2015/2016, nous n'avons reçu aucun versement refusé. Le principe de confiance a fonctionné :) 
 
 ## Que faire s’il existe des différences entre le responsable financier enregistré sur Siècle et l’attributaire de la bourse ?
 Dans ce cas la meilleure chose à faire est de contacter la famille pour comprendre le changement de responsable financier.  
 
 ## Comment traitez-vous le cas des concubinages ?
 Quand le foyer fiscal indique "célibataire", on demande automatiquement au demandeur de préciser s'il vit avec un conjoint. En cas de concubinage on demande donc les informations fiscales du conjoint. 
-Cela reste du déclaratif, on ne peut pas savoir si les parents vivent réellement ensemble où pas... comme c'est le cas aujourd'hui avec les formulaires papiers! 
+Cela reste du déclaratif, on ne peut pas savoir si les parents vivent réellement ensemble ou pas... comme c'est le cas aujourd'hui avec les formulaires papier ! 
 
 ## Comment accompagner les familles qui ne sont pas équipées ou qui ont des difficultés d'usage d'Internet ?
 Pour les familles qui n'ont pas internet, certains établissements pilotes organisent des permanences à l'intendance durant lesquelles les familles pouvaient venir faire leur demande en ligne. 
