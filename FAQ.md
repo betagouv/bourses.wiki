@@ -5,7 +5,7 @@ La seule solution que nous ayons trouvé pour l'instant, c'est qu'en cas de bais
 Les informations envoyées par [Bourse](bourse.beta.gouv.fr) ne sont pas automatiquement enregistrées dans votre logiciel métier (GFE, SIECLE ou ALIZE). Néanmoins vous pouvez très simplement copier l'essentiel des informations utiles dans votre logiciel. Nous recommandons de synchroniser l'instruction des demandes reçues par [Bourse](bourse.beta.gouv.fr) et la saisie dans votre logiciel métier afin d'assurer un suivi exact des demandes reçues. Ainsi, il est préférable de ne notifier une famille qu'après avoir saisie sa demande dans SIECLE. 
 
 ## Comment savoir si les données complétées par la famille correspondent à l'année d'imposition demandée ?
-Les parents ne peuvent saisir que les renseignements de leur avis d'imposition N-1 sur les revenus N-2. 
+Si les parents commencent à saisir les données du mauvais avis d'imposition, le site reconnait qu'il ne s'agit pas de la bonne année et les en informe. 
 
 ## Pourquoi on ne peut pas récupérer le nombre d'enfants directement depuis le service des impôts ?
 Le service des impôts transmet le nombre de "Personnes à charge", dont [la définition est différente](http://www.impots.gouv.fr/portal/dgi/public/popup?espId=1&typePage=cpr02&docOid=documentstandard_1537&temNvlPopUp=true) du nombre d'enfants. Les utilisateurs doivent donc saisir manuellement le nombre d'enfants à charge de façon déclarative. 
